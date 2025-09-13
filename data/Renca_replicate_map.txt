@@ -1,0 +1,36 @@
+Replicate Header	cell_line	condition	Sample	Control
+Renca_INPUT	Renca	INPUT	Renca_INPUT	
+Renca_OUTPUT	Renca	OUTPUT	Renca_OUTPUT	Renca_INPUT
+Renca_IFNG	Renca	IFNG	Renca_IFNG	Renca_OUTPUT
+Renca_IFNB	Renca	IFNB	Renca_IFNB	Renca_OUTPUT
+Renca_TNFA	Renca	TNFA	Renca_TNFA	Renca_OUTPUT
+Renca_NSG_1	Renca	NSG	Renca_NSG	Renca_OUTPUT
+Renca_NSG_2	Renca	NSG	Renca_NSG	Renca_OUTPUT
+Renca_NSG_3	Renca	NSG	Renca_NSG	Renca_OUTPUT
+Renca_NSG_4	Renca	NSG	Renca_NSG	Renca_OUTPUT
+Renca_NSG_5	Renca	NSG	Renca_NSG	Renca_OUTPUT
+Renca_NSG_6	Renca	NSG	Renca_NSG	Renca_OUTPUT
+Renca_NSG_7	Renca	NSG	Renca_NSG	Renca_OUTPUT
+Renca_NSG_8	Renca	NSG	Renca_NSG	Renca_OUTPUT
+Renca_NSG_9	Renca	NSG	Renca_NSG	Renca_OUTPUT
+Renca_NSG_10	Renca	NSG	Renca_NSG	Renca_OUTPUT
+Renca_WT_1	Renca	WT	Renca_WT	Renca_NSG
+Renca_WT_2	Renca	WT	Renca_WT	Renca_NSG
+Renca_WT_3	Renca	WT	Renca_WT	Renca_NSG
+Renca_WT_4	Renca	WT	Renca_WT	Renca_NSG
+Renca_WT_5	Renca	WT	Renca_WT	Renca_NSG
+Renca_WT_6	Renca	WT	Renca_WT	Renca_NSG
+Renca_WT_7	Renca	WT	Renca_WT	Renca_NSG
+Renca_WT_8	Renca	WT	Renca_WT	Renca_NSG
+Renca_WT_9	Renca	WT	Renca_WT	Renca_NSG
+Renca_WT_10	Renca	WT	Renca_WT	Renca_NSG
+Renca_IO_1	Renca	IO	Renca_IO	Renca_NSG
+Renca_IO_2	Renca	IO	Renca_IO	Renca_NSG
+Renca_IO_3	Renca	IO	Renca_IO	Renca_NSG
+Renca_IO_4	Renca	IO	Renca_IO	Renca_NSG
+Renca_IO_5	Renca	IO	Renca_IO	Renca_NSG
+Renca_IO_6	Renca	IO	Renca_IO	Renca_NSG
+Renca_IO_7	Renca	IO	Renca_IO	Renca_NSG
+Renca_IO_8	Renca	IO	Renca_IO	Renca_NSG
+Renca_IO_9	Renca	IO	Renca_IO	Renca_NSG
+Renca_IO_10	Renca	IO	Renca_IO	Renca_NSG

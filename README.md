@@ -1,6 +1,6 @@
 # Pooled CRISPR Screen Data Processing
 
-This guide will explain our workflow for processing *in vivo* pooled CRISPR screens...
+This guide will explain our workflow for processing genome-wide pooled CRISPR screens
 
 ## Generating Guide Fold Changes
 
@@ -40,7 +40,7 @@ From the protocol directory, run:
 ### Running Workflow
 
 notebooks/calc_guide_foldchanges.ipynb shows how to generate 
-Quantile normalized fold changes for the *in vivo* screen performed in Dubrot et. al. 2021<sup>1</sup>
+quantile normalized fold changes for CRISPR screens screen performed in Dubrot et. al. 2021<sup>1</sup>, Dubrot & Du et. al. 2022<sup>2</sup>, and Cheruiyot et. al. 2025
 
 The general workflow is: 
 
@@ -57,16 +57,11 @@ The general workflow is:
 ## Downstream analysis of guide fold changes
  
  
-### Installing Requirements 
 
-##### with Anaconda:
-
-
-##### with Docker:
 
 ### Hit calling with STARS:
 
-The STARS algorithm<sup> 2</sup> can be used to find enriched an depleted genes from a screen.
+The STARS algorithm<sup> 3</sup> can be used to find enriched and depleted genes from a screen.
 
 to run: 
 
@@ -123,5 +118,6 @@ python scripts/hypergeom.py \
 
 citations: 
  1) Dubrot J, Lane-Reticker SK, Kessler EA, Ayer A, Mishra G, Wolfe CH, et al. In vivo screens using a selective CRISPR antigen removal lentiviral vector system reveal immune dependencies in renal cell carcinoma. Immunity [Internet]. 2021 Jan 20; Available from: http://dx.doi.org/10.1016/j.immuni.2021.01.001
- 2) Doench JG, Hartenian E, Graham DB, Tothova Z, Hegde M, Smith I, et al. Rational design of highly active sgRNAs for CRISPR-Cas9-mediated gene inactivation. Nat Biotechnol. 2014 Dec;32(12):1262–7.
+ 2) Dubrot, J., Du, P.P., Lane-Reticker, S.K. et al. In vivo CRISPR screens reveal the landscape of immune evasion pathways across cancer. Nat Immunol 23, 1495–1506 (2022). https://doi.org/10.1038/s41590-022-01315-x
+ 3) Doench JG, Hartenian E, Graham DB, Tothova Z, Hegde M, Smith I, et al. Rational design of highly active sgRNAs for CRISPR-Cas9-mediated gene inactivation. Nat Biotechnol. 2014 Dec;32(12):1262–7.
  
